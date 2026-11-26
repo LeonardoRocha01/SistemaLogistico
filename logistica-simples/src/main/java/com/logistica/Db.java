@@ -19,9 +19,10 @@ public final class Db {
     public static void init(Connection c) throws SQLException{
         try(Statement s = c.createStatement()) {
             s.execute("""
-                CREATE TABLE IF NOT EXIST produto""")(
-                    sl
-                );
+                CREATE TABLE IF NOT EXIST produto(
+                    sku TEXT PRIMARY KEY,
+                    nome TEXT NOT NULL,
+                    minimo INTEGER NOT NULL DEFAULT 5)""");
         }
     }
 }
