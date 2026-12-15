@@ -44,7 +44,7 @@ public final class Db {
                     sku TEXT NOT NULL,
                     lote TEXT, 
                     qtd INTEGER NOT NULL,
-                    origem TEXT,
+                    origem TEXT
                 )""");
         }
     }
